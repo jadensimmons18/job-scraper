@@ -1,0 +1,7 @@
+anthropic>=2.22
+requests>=2.31
+beautifulsoup4>=4.12
+pydantic>=2.6
+python-dotenv>=1.0
+# Optional but recommended: reads careers pages that are built with JavaScript.
+playwright>=1.48
